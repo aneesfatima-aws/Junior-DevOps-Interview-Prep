@@ -1,9 +1,3 @@
-Great plan. For a Junior DevOps interview, Linux is usually the strongest filter because almost everything in DevOps runs on Linux servers (cloud VMs, containers, CI/CD runners, Kubernetes nodes, etc.).
-
-We’ll treat this like an interview-prep bootcamp: **concept → why it matters in DevOps → commands → common interview questions**.
-
----
-
 # Phase 1 — Linux Deep Study
 
 ## 1) Linux Directory Structure (Very Important)
